@@ -308,7 +308,7 @@ document.addEventListener('DOMContentLoaded', () => {
             console.warn('reCAPTCHA desligado: preencha RECAPTCHA_SITE_KEY em auth.js.');
         } else {
             window.__aoCarregarRecaptcha = () => {
-                recaptchaId = window.grecaptcha.render(caixaCaptcha, { sitekey: RECAPTCHA_SITE_KEY, theme: 'dark', hl: 'pt-BR' });
+                recaptchaId = window.grecaptcha.render(caixaCaptcha, { sitekey: RECAPTCHA_SITE_KEY, theme: 'light', hl: 'pt-BR' });
             };
             const tag = document.createElement('script');
             tag.src = 'https://www.google.com/recaptcha/api.js?onload=__aoCarregarRecaptcha&render=explicit&hl=pt-BR';
