@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-fundo="marinho">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,13 +8,14 @@
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <meta name="theme-color" content="#070f1a">
+    <meta name="theme-color" content="#dcecf1">
     <title>YACHTINCASH - Login</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tema-oceano.css">
+    <link rel="stylesheet" href="auth-b.css">
     <!-- Enquanto o Firebase confere se já existe sessão, o formulário fica escondido
          (evita piscar a tela de login para quem já está logado e vai ser levado ao painel).
          O sessao-ativa.js libera a tela; o temporizador abaixo é a garantia caso algo falhe. -->
@@ -24,19 +25,22 @@
         setTimeout(function () { document.documentElement.classList.remove('checando-sessao'); }, 3500);
     </script>
 </head>
-<body>
+<body class="auth-b">
+    <svg class="ondas" viewBox="0 0 920 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 100q115-60 230 0t230 0t230 0t230 0V240H0z" fill="#a9cfd9"/><path d="M0 165q115-50 230 0t230 0t230 0t230 0V240H0z" fill="#0b5f73"/></svg>
     <div class="container">
         <div class="card">
             <div class="logo-container">
-                <img src="logo-completa.png" alt="Yachtincash Logo" class="logo-img">
+                <div class="marca"><img src="icon-192.png" alt="">YachtInCash</div>
+                <h1>Que bom te ver de novo</h1>
+                <p class="sub">Entre para continuar de onde parou.</p>
             </div>
             <form id="loginForm">
                 <div class="form-group">
-                    <label>E-mail</label>
-                    <input type="email" id="email" required placeholder="Digite seu e-mail">
+                    <label for="email">Seu e-mail</label>
+                    <input type="email" id="email" required placeholder="nome@exemplo.com">
                 </div>
                 <div class="form-group">
-                    <label>Senha</label>
+                    <label for="password">Sua senha</label>
                     <div class="password-field">
                         <input type="password" id="password" required placeholder="Digite sua senha">
                         <button type="button" class="toggle-password" data-target="password" aria-label="Mostrar senha">
@@ -51,10 +55,10 @@
                 <!-- reCAPTCHA (carregado pelo auth.js) -->
                 <div id="recaptchaBox" style="margin: 12px 0;"></div>
 
-                <button type="submit" class="btn">Entrar</button>
+                <button type="submit" class="btn">Entrar na minha conta</button>
             </form>
             <div class="link-text">
-                Não tem uma conta? <a href="register.html">Cadastre-se (Ganhe R$ 5,00)</a>
+                Ainda não tem conta? <a href="register.html">Cadastre-se e ganhe R$ 5</a>
             </div>
         </div>
     </div>
