@@ -1,0 +1,28 @@
+/* Login e cadastro — tema claro "Dia no mar" */
+html body.auth-b:not(#x){margin:0;min-height:100vh;min-height:100dvh;background:#dcecf1;color:#0d2b40;font-family:Figtree,sans-serif;display:flex;align-items:center;justify-content:center;overflow-x:hidden}
+body.auth-b:not(#x)::before,body.auth-b:not(#x)::after{display:none}
+body.auth-b:not(#x) .ondas{position:fixed;left:0;bottom:0;width:100%;height:240px;z-index:0;pointer-events:none}
+body.auth-b:not(#x) .container{position:relative;z-index:1;width:100%;max-width:424px;margin:0;padding:20px 12px;box-sizing:border-box}
+body.auth-b:not(#x) .card{width:100%;max-width:none;box-sizing:border-box;margin:0;padding:28px 22px;background:#fff;border:0;border-top:6px solid #0b5f73;border-radius:24px;box-shadow:0 30px 60px -24px #0d2b4066;text-align:left;backdrop-filter:none;animation:none}
+body.auth-b:not(#x) .card::before,body.auth-b:not(#x) .card::after{display:none}
+body.auth-b:not(#x) .marca{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;margin-bottom:14px}
+body.auth-b:not(#x) .marca img{width:44px;height:44px;border-radius:50%}
+body.auth-b:not(#x) .card h1{margin:0;font:800 27px 'Bricolage Grotesque',Figtree,sans-serif;color:#0d2b40}
+body.auth-b:not(#x) .sub{margin:6px 0 16px;font-size:15px;line-height:1.45;color:#3d5768}
+body.auth-b:not(#x) .card .form-group{margin:0 0 12px;text-align:left}
+body.auth-b:not(#x) .card .form-group label{display:block;margin-bottom:5px;font-size:14px;font-weight:600;color:#0d2b40;text-transform:none;letter-spacing:0}
+body.auth-b:not(#x) .card .form-group input{width:100%;height:48px;box-sizing:border-box;padding:0 14px;font-size:16px;color:#0d2b40;background:#f6fafb;border:1px solid #7b909e;border-radius:12px;box-shadow:none}
+body.auth-b:not(#x) .card .form-group input:focus{outline:3px solid #0b5f73;background:#fff}
+body.auth-b:not(#x) .card .form-group input::placeholder{color:#5b7182}
+body.auth-b:not(#x) .card .password-field input{padding-right:52px}
+body.auth-b:not(#x) .card .toggle-password{color:#0b5f73}
+body.auth-b:not(#x) .forca{height:6px;border-radius:9px;background:#dbe6ea;overflow:hidden;margin:-4px 0 12px}
+body.auth-b:not(#x) .forca i{display:block;height:100%;width:0;background:#0b5f73}
+body.auth-b:not(#x) .dica,body.auth-b:not(#x) .email-aviso-cadastro{font-size:12.5px;line-height:1.45;color:#3d5768;text-align:center;margin:0 0 12px}
+body.auth-b:not(#x) #recaptchaBox{display:flex;justify-content:center;margin:12px 0}
+body.auth-b:not(#x) .card .btn{width:100%;height:52px;border:0;border-radius:12px;background:#0b5f73;color:#fff;font:800 16px Figtree,sans-serif;box-shadow:0 5px 0 #073f4d}
+body.auth-b:not(#x) .card .link-text{margin-top:18px;text-align:center;font-size:14px;line-height:1.8;color:#3d5768}
+body.auth-b:not(#x) .card .link-text a{color:#0b5f73;font-weight:600}
+body.auth-b:not(#x) .aviso-sessao{background:#fff3d6;color:#5a3d05;border:0;border-radius:12px;box-shadow:none;font-size:13px}
+@media(max-width:359px){body.auth-b:not(#x) #recaptchaBox{transform:scale(.85);transform-origin:left;justify-content:flex-start}}
+body.auth-b:not(#x) .card .link-text a{display:inline-block}
