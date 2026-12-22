@@ -26,3 +26,8 @@ body.auth-b:not(#x) .card .link-text a{color:#0b5f73;font-weight:600}
 body.auth-b:not(#x) .aviso-sessao{background:#fff3d6;color:#5a3d05;border:0;border-radius:12px;box-shadow:none;font-size:13px}
 @media(max-width:359px){body.auth-b:not(#x) #recaptchaBox{transform:scale(.85);transform-origin:left;justify-content:flex-start}}
 body.auth-b:not(#x) .card .link-text a{display:inline-block}
+/* Campos preenchidos automaticamente pelo navegador: texto escuro em fundo claro */
+body.auth-b:not(#x) .card .form-group input:-webkit-autofill,
+body.auth-b:not(#x) .card .form-group input:-webkit-autofill:hover,
+body.auth-b:not(#x) .card .form-group input:-webkit-autofill:focus{-webkit-text-fill-color:#0d2b40!important;-webkit-box-shadow:0 0 0 1000px #f6fafb inset!important;box-shadow:0 0 0 1000px #f6fafb inset!important;caret-color:#0d2b40}
+body.auth-b:not(#x){color-scheme:light}
